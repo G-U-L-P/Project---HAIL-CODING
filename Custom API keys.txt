@@ -1,0 +1,7 @@
+# Add your own AIs here. One block per AI, separated by a blank line.
+# URL and MODEL are optional. Without URL, the OpenAI address is used.
+
+# API KEY : paste-your-key-here
+# NAME : My AI
+# URL : https://example.com/v1
+# MODEL : model-name
