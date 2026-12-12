@@ -2,7 +2,7 @@
 
 A local AI chat app for Windows that lets you use several AIs in one place, keeps your memory between chats, and never loses your place when a model runs out of tokens.
 
-**Developed and founded by:** ______________________
+
 
 ---
 
