@@ -2,6 +2,8 @@
 
 A local AI chat app for Windows that lets you use several AIs in one place, keeps your memory between chats, and never loses your place when a model runs out of tokens.
 
+**Developed and founded by:** ______________________
+
 ---
 
 ## How it started
@@ -57,12 +59,6 @@ A project is its own folder inside `context/`. Every chat in the project stores 
 | Storage | Plain files in the app folder (JSON and TXT) |
 | Providers | Claude, ChatGPT, plus any number of custom AIs |
 
-### Install and run
-1. Install Python 3.10+ from python.org.
-2. Download or clone this repository.
-3. Double-click **`start.bat`**. The first run installs what it needs and opens the app in your browser.
-4. Open **Settings** and add your API key.
-
 ### Folder layout
 ```
 G.U.L.P/
@@ -79,6 +75,69 @@ G.U.L.P/
 ├── filters/                saved writing filters
 └── config/                 settings, keys, themes, background image
 ```
+
+---
+
+## Instructions
+
+### 1. Install
+1. Install **Python 3.10 or newer** from python.org. During setup, tick **"Add python.exe to PATH"**.
+2. Download this repository (green **Code** button > **Download ZIP**) and extract it to a folder, for example `C:\GULP`.
+3. Double-click **`start.bat`**. The first run installs what it needs, which takes a minute. Later runs start in seconds.
+4. Your browser opens at `http://127.0.0.1:8765`. Keep the black window open while you use the app. Close it to stop G.U.L.P.
+
+### 2. Add your API key
+1. Open **Settings** (bottom of the sidebar).
+2. Paste your Claude or ChatGPT key into its box and press **Save**.
+3. For extra AIs or extra Claude keys, use **Add another AI** in Settings, or edit `Custom API keys.txt`.
+
+Keys come from the provider's developer site, not from the normal chat website, and API usage is billed separately.
+
+### 3. Start chatting
+1. Press **+ New chat**.
+2. Choose the AI and model at the top, and the mode: **Writing** or **Code**.
+3. Type your message and press **Enter**. Use **Shift + Enter** for a new line.
+
+### 4. Save and reuse context
+- Press **Save context** any time. The background AI writes a context file for this chat. Saving again adds to the same file.
+- To save automatically, turn on **Auto-save context** in Settings.
+- In a new chat, press **Import context**, then pick a saved context or choose **Open from files**. The chat shows a "Context" tag, and the AI now knows what happened before.
+- A red dot next to a chat means its context file is missing or almost empty. Press **Save context** to fix it.
+- Set a strong **Background AI** in Settings before relying on contexts.
+
+### 5. Writing mode
+1. Press **Filters** in the top bar.
+2. Tick the filters you want. They stack.
+3. Use **+ New filter** to add your own: give it a name and the instruction or context the AI should follow.
+
+### 6. Code mode
+1. Switch to **Code** and describe what you need. The code comes first, then a short explanation.
+2. If the reply runs out of tokens, a **handoff card** appears and a handoff file is saved in `handoffs/`.
+3. Pick which AI should continue, press **Continue**, and it picks up from the handoff.
+4. To test handoffs, lower **Code mode: max tokens** in Settings.
+
+### 7. Projects
+1. Press **+** next to **Projects** and name it.
+2. Open the project in the sidebar and press **+ Chat in <name>**.
+3. Every chat in the project saves its context in `context/<ProjectName>/`.
+
+### 8. Customize
+Open **Settings** to change the theme, add your own colours, upload a background image, and adjust opacity and animations.
+
+### 9. Update to a new version
+Download the new files and copy them over your old folder. Your keys, chats, contexts, filters and themes are kept because they live in their own folders. Press **Ctrl + F5** in the browser afterwards to load the new interface.
+
+### Troubleshooting
+| Problem | Fix |
+|---|---|
+| "Python was not found" | Reinstall Python and tick **Add python.exe to PATH**. |
+| Page won't load | Make sure the black `start.bat` window is still open. |
+| Port already in use | G.U.L.P is already running. Close the other window and start again. |
+| "No API key" message | Add the key in Settings and press **Save**. |
+| Looks wrong after an update | Press **Ctrl + F5**. |
+| Context save fails | Check the key and credit for your Background AI in Settings. |
+| New AI missing from the list | Check `Custom API keys.txt`, then reopen Settings. |
+| Other devices can't connect | Turn on **Allow other devices on my Wi-Fi**, restart G.U.L.P, and use the address shown in the black window. |
 
 ---
 
@@ -163,7 +222,6 @@ You are fully responsible for your own use, your API keys and spending, the cont
 - `G.U.L.P.exe` build and a phone-friendly layout
 
 ---
-
 Copyright © 2026 G.U.L.P Softwares. All rights reserved.
 
 G.U.L.P - Project Hail Coding
