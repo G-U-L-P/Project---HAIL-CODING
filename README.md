@@ -2,8 +2,6 @@
 
 A local AI chat app for Windows that lets you use several AIs in one place, keeps your memory between chats, and never loses your place when a model runs out of tokens.
 
-**Developed and founded by:** Dhruv
-
 ---
 
 ## How it started
@@ -166,4 +164,7 @@ You are fully responsible for your own use, your API keys and spending, the cont
 
 ---
 
-**Developed and founded by:** ______________________
+Copyright © 2026 G.U.L.P Softwares. All rights reserved.
+
+G.U.L.P - Project Hail Coding
+Developed and founded by Dhruv.
