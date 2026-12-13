@@ -225,4 +225,4 @@ You are fully responsible for your own use, your API keys and spending, the cont
 Copyright © 2026 G.U.L.P Softwares. All rights reserved.
 
 G.U.L.P - Project Hail Coding
-Developed and founded by Dhruv.
+Developed and founded by Danny.
